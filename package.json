@@ -1,0 +1,62 @@
+{
+  "name": "@lician/mcp-server",
+  "version": "1.5.1",
+  "mcpName": "io.github.SebastianBO/financial-data",
+  "description": "MCP server for the Lician API: Lician Quant grades and screener, SEC-verified earnings and stock reactions, FINRA short interest and volume, SEC filing changes, statements and 13F holdings",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "lician-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "financial-data",
+    "stock-api",
+    "lician",
+    "claude",
+    "anthropic",
+    "openai",
+    "insider-trading",
+    "institutional-holdings",
+    "financials",
+    "quant-ratings",
+    "earnings",
+    "short-interest",
+    "finra",
+    "sec-filings"
+  ],
+  "author": "Lician <api@lician.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SebastianBO/lician-mcp-server.git"
+  },
+  "homepage": "https://lician.com/mcp",
+  "bugs": {
+    "url": "https://github.com/SebastianBO/lician-mcp-server/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}

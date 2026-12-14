@@ -1,0 +1,17 @@
+{
+  "name": "lician-financial-data",
+  "version": "1.5.1",
+  "description": "Lician Financial Data MCP — quant grades, SEC-verified earnings, FINRA short data, SEC filing changes, statements, 13F",
+  "mcpServers": {
+    "lician": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@lician/mcp-server"
+      ],
+      "env": {
+        "LICIAN_API_KEY": "$LICIAN_API_KEY"
+      }
+    }
+  }
+}

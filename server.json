@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.SebastianBO/financial-data",
+  "description": "US stock data for agents: quant grades, SEC-verified earnings, FINRA short data, filings",
+  "repository": {
+    "url": "https://github.com/SebastianBO/lician-mcp-server",
+    "source": "github"
+  },
+  "version": "1.5.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@lician/mcp-server",
+      "version": "1.5.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "description": "Required API key for /api/v1 data tools. Get a free key at https://lician.com/developers/signup",
+          "isRequired": true,
+          "format": "string",
+          "isSecret": true,
+          "name": "LICIAN_API_KEY"
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://lician.com/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Optional Lician API key for tools/call. Without it, sign in with a Lician account (OAuth 2.1). Free key: https://lician.com/developers/signup",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "websiteUrl": "https://lician.com/mcp"
+}
