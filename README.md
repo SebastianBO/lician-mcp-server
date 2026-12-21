@@ -1,5 +1,7 @@
 # Lician MCP server
 
+[![Lician MCP server](https://glama.ai/mcp/servers/SebastianBO/lician-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/SebastianBO/lician-mcp-server)
+
 Read-only US stock research data for AI assistants, over the [Model Context Protocol](https://modelcontextprotocol.io):
 SEC financial statements and filings, what changed between filings, insider trades (Form 4), 13F holdings, earnings
 verified against SEC filings and the stock's reaction, FINRA short interest and short volume, Lician Quant grades and
@@ -18,7 +20,7 @@ carries its source. Lician makes no predictions and gives no investment advice.
 ### Remote server (sign in, no key to copy)
 
 Add `https://lician.com/mcp` as a remote MCP server. The client opens the Lician sign-in (OAuth 2.1) the first time a
-tool is called; the free plan needs no card.
+tool is called. Listing the tools needs no account; data calls use prepaid credits ($5 for 5,000 requests, no expiry) or a monthly plan.
 
 | Client | How |
 |---|---|
@@ -47,7 +49,7 @@ Prefer a key? Send it with the remote server instead of signing in: header `X-AP
 
 ### npm package (stdio)
 
-Needs Node.js 18 or later and a Lician API key ([free key](https://lician.com/developers/signup)).
+Needs Node.js 18 or later and a Lician API key ([create one](https://lician.com/developers/signup); data calls use prepaid credits or a monthly plan).
 
 ```json
 {
@@ -77,15 +79,15 @@ stdio servers. From a shell: `LICIAN_API_KEY=lc_your_key npx -y @lician/mcp-serv
 
 ## Limits
 
-| Plan | Requests per day |
+| Plan | Requests |
 |---|---|
-| Free key | 100, at teaser depth (for example 25 screener rows, 4 quarters of earnings history, 6 short-interest reports, 63 days of short volume, 2 statement periods) |
-| Basic | 10,000, full depth |
-| Pro | 100,000, full depth |
-| Commercial | 500,000, full depth, with display and redistribution rights under the [data licence](https://lician.com/data-licence) |
+| Prepaid | $5 for 5,000 requests, one credit per request, no expiry. A key with no credits answers `credits_required`. |
+| Basic | 10,000 a day, full depth |
+| Pro | 100,000 a day, full depth |
+| Commercial | 500,000 a day, full depth, with display and redistribution rights under the [data licence](https://lician.com/data-licence) |
 
-Counters reset at midnight UTC. A call over the limit answers `daily_quota_exceeded` with `limit`, `used` and
-`resets_at`. Plans: [lician.com/developers/pricing](https://lician.com/developers/pricing). Free, Basic and Pro keys
+Daily counters reset at midnight UTC. A call over the limit answers `daily_quota_exceeded` with `limit`, `used` and
+`resets_at`. Plans: [lician.com/developers/pricing](https://lician.com/developers/pricing). Prepaid, Basic and Pro keys
 are for internal and personal use.
 
 ## Tools
