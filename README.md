@@ -10,7 +10,7 @@ screener, and earnings call transcripts, guidance and management track records.
 Every answer comes from [Lician](https://lician.com)'s own tables, built from public filings and market data, and
 carries its source. Lician makes no predictions and gives no investment advice.
 
-- Remote server (recommended): **`https://lician.com/mcp`**: streamable HTTP, 41 tools, sign in with a Lician account
+- Remote server (recommended): **`https://lician.com/mcp`**: streamable HTTP, 47 tools, sign in with a Lician account
 - npm package (stdio): **`@lician/mcp-server`**: runs on your machine and calls the [Lician API](https://lician.com/developers) with an API key
 - Page with install buttons, example transcripts and live coverage figures: [lician.com/mcp](https://lician.com/mcp)
 - Registry name: `io.github.SebastianBO/financial-data`
@@ -94,7 +94,7 @@ are for internal and personal use.
 
 All tools are read-only (`readOnlyHint: true`, `destructiveHint: false`).
 
-### Remote server (41 tools)
+### Remote server (47 tools)
 
 | Tool | What it returns | Also in npm package |
 |---|---|---|
@@ -139,6 +139,12 @@ All tools are read-only (`readOnlyHint: true`, `destructiveHint: false`).
 | `get_signals` | Lician signals (insider buying clusters, large insider buys, post-earnings drift, implied vs actual earnings move) with their measured historical… | yes |
 | `get_call_mentions` | Which other companies named a stock on their earnings calls (read-through), or which companies one call or one company's calls named | yes |
 | `get_call_facts` | How a company's earnings call Q&A went, per call | yes |
+| `get_company_network` | How a company is connected to other listed companies, ranked, with a source and date on every edge | no |
+| `get_congress_trades` | Stock trades disclosed by members of the US House, newest disclosure first | no |
+| `get_etf_holdings` | What an ETF holds, or which ETFs hold a stock, largest position first | no |
+| `get_ipo_filings` | Companies preparing or pricing a US listing, newest filing first (S-1, F-1 and amendments) | no |
+| `get_macro_series` | US economic series from the publishing agencies via FRED: growth, inflation, labor, policy rates and the Treasury yield curve | no |
+| `get_ownership_filings` | SEC ownership filings about one US company, newest first, including Form 144 notices of planned insider sales | no |
 
 ### npm package only
 
