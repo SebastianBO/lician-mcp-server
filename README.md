@@ -1,5 +1,7 @@
 # Lician MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sebastianbo-lician-mcp-server-0498121d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sebastianbo-lician-mcp-server-0498121d)
+
 [![Lician MCP server](https://glama.ai/mcp/servers/SebastianBO/lician-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/SebastianBO/lician-mcp-server)
 
 Read-only US stock research data for AI assistants, over the [Model Context Protocol](https://modelcontextprotocol.io):
